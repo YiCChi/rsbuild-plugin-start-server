@@ -211,7 +211,7 @@ importers:
     devDependencies:
       '@hono/node-server':
         specifier: 2.1.11
-        version: 2.1.11(hono@4.13.22)
+        version: 2.1.11(hono@4.13.23)
       '@rsbuild/core':
         specifier: 'catalog:'
         version: 2.3.5
@@ -219,8 +219,8 @@ importers:
         specifier: 'catalog:'
         version: 26.6.11
       hono:
-        specifier: 4.13.22
-        version: 4.13.22
+        specifier: 4.13.23
+        version: 4.13.23
       rsbuild-plugin-start-server:
         specifier: workspace:*
         version: link:../plugin
@@ -240,8 +240,8 @@ importers:
         specifier: 0.10.1
         version: 0.10.1
       '@rstest/core':
-        specifier: 1.0.0-beta.0
-        version: 1.0.0-beta.0
+        specifier: 1.0.0-beta.1
+        version: 1.0.0-beta.1
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.11
@@ -563,8 +563,8 @@ packages:
       '@swc/helpers':
         optional: true
 
-  '@rstest/core@1.0.0-beta.0':
-    resolution: {integrity: sha512-4lXrXYDhQ3x0gaBEJLgD6zwqftV+9s6v2QkUS0Vv8NgVDBdZqhUv1K1Sk1T0eXo8s6ld6l8QuHPdGaOKmXMVSw==}
+  '@rstest/core@1.0.0-beta.1':
+    resolution: {integrity: sha512-9culjI/16DxOrW16bOd03xuRBs5Vo6EUBLsPFhkQNvMj6tqwAFyNrs2c2DVUTFf4YnVSFBnT6UJdgFz5OzNIzw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -805,8 +805,8 @@ packages:
   cjs-module-lexer@2.3.0:
     resolution: {integrity: sha512-lmNyBzi6iYiqyrExTctfmjd8tInx+dHu9PBomTfH5RXS53c27JMFJgzNv5TyAnm3PgGf+MLy0+Ws41/HlVxdKQ==}
 
-  hono@4.13.22:
-    resolution: {integrity: sha512-wncKd5/40Pj8grx0RZ2fgNIicFEmVFwIHT5UFLTnphR8I6AQWFf9c2JoM6ZJ9g8y4pMzg3sNlCVNe0m2Yclg0Q==}
+  hono@4.13.23:
+    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
     engines: {node: '>=16.9.0'}
 
   node@runtime:26.13.1:
@@ -1003,9 +1003,9 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@hono/node-server@2.1.11(hono@4.13.22)':
+  '@hono/node-server@2.1.11(hono@4.13.23)':
     dependencies:
-      hono: 4.13.22
+      hono: 4.13.23
 
   '@napi-rs/wasm-runtime@1.2.7(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)':
     dependencies:
@@ -1193,7 +1193,7 @@ snapshots:
     optionalDependencies:
       '@swc/helpers': 0.5.24
 
-  '@rstest/core@1.0.0-beta.0':
+  '@rstest/core@1.0.0-beta.1':
     dependencies:
       '@rsbuild/core': 2.3.5
       '@types/chai': 5.2.3
@@ -1345,7 +1345,7 @@ snapshots:
 
   cjs-module-lexer@2.3.0: {}
 
-  hono@4.13.22: {}
+  hono@4.13.23: {}
 
   node@runtime:26.13.1: {}
 
