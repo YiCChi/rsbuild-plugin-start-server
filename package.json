@@ -15,15 +15,15 @@
     "fmt": "oxfmt --write"
   },
   "devDependencies": {
-    "oxfmt": "0.80.0",
+    "oxfmt": "0.82.0",
     "typescript": "catalog:"
   },
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.13.1",
+      "version": "26.15.0",
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.29.0"
 }
