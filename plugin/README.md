@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/rsbuild-plugin-start-server)](https://www.npmjs.com/package/rsbuild-plugin-start-server)
 [![npm downloads](https://img.shields.io/npm/dm/rsbuild-plugin-start-server)](https://www.npmjs.com/package/rsbuild-plugin-start-server)
-[![license](https://img.shields.io/npm/l/rsbuild-plugin-start-server)](https://github.com/YiCChi/rsbuild-plugin-start-server/blob/main/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/YiCChi/rsbuild-plugin-start-server/blob/main/LICENSE)
 
 Start your Node.js server after an **Rsbuild** build, and restart it on every rebuild.
 
@@ -237,7 +237,7 @@ and describe any behavior change in the PR.
 
 ## License
 
-MIT © YiCChi (2025-present)
+[MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) © YiCChi (2025-present)
 
 ## Acknowledgements
 
