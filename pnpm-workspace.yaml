@@ -5,7 +5,7 @@ saveExact: true
 
 catalog:
   '@types/node': 26.6.12
-  typescript: 7.0.2
+  typescript: 7.1.2
   '@rsbuild/core': 2.3.10
 
 minimumReleaseAge: 1440
